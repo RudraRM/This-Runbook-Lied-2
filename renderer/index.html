@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+<title>This Runbook Lied</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>This Runbook Lied</h1><p>Upload a runbook. Find where it lies. Approve the fix.</p></header>
+<main>
+  <section id="upload">
+    <label id="drop" for="file"><strong>Drop a runbook here</strong><span>or click to choose a .md / .txt file</span></label>
+    <input id="file" type="file" accept=".md,.txt,.markdown,.log,text/*" hidden>
+    <p class="or">or paste it</p>
+    <textarea id="paste" placeholder="Paste the incident ticket and runbook steps..."></textarea>
+    <button id="go" class="primary">Examine runbook</button>
+    <p id="err" class="error" hidden></p>
+  </section>
+  <section id="review" hidden></section>
+  <section id="summary" hidden></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

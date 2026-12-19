@@ -1,0 +1,26 @@
+{
+  "name": "this-runbook-lied",
+  "version": "1.0.0",
+  "description": "Upload an IT runbook, find where it lied, approve a fix, get a summary.",
+  "main": "main.js",
+  "author": "RudraRM",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test.js",
+    "dist": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.rudrarm.thisrunbooklied",
+    "productName": "This Runbook Lied",
+    "files": ["main.js", "preload.js", "engine.js", "renderer/**"],
+    "artifactName": "This-Runbook-Lied-${os}-${arch}.${ext}",
+    "mac": { "target": ["zip"], "category": "public.app-category.developer-tools", "identity": null },
+    "win": { "target": ["zip"] },
+    "linux": { "target": ["zip"], "category": "Utility" }
+  }
+}
